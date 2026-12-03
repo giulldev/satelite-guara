@@ -136,5 +136,5 @@ Principais funções:
 
 ## Autoras
 
-- **Giullia de Abreu Carvalho** — [GitHub](https://github.com/SEU-USUARIO)
-- **Raquel da Silva Paixão** — [GitHub](https://github.com/USUARIO-DA-RAQUEL)
+- **Giullia de Abreu Carvalho** — [GitHub](https://github.com/giulldev)
+- **Raquel da Silva Paixão**
