@@ -3,8 +3,8 @@
  * Universidade Presbiteriana Mackenzie
  *
  * Integrantes:
- *   Giullia de Abbreu Carvalho - RA: 10751823
- *   Raquel da Silva Paixao     - RA: 10749434
+ *   Giullia de Abbreu Carvalho
+ *   Raquel da Silva Paixao     
  *
  * Modo 1: le um mapa N x M e imprime o codigo (codificacao recursiva).
  * Modo 2: le um codigo e reconstroi o mapa N x M (decodificacao recursiva),
