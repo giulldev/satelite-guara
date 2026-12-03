@@ -4,7 +4,7 @@ Programa em C que **comprime e reconstrói mapas de terreno** usando divisão re
 
 ## Sobre
 
-Projeto 2 da disciplina de **Algoritmos e Programação II**, na Universidade Presbiteriana Mackenzie (2º semestre de 2026), desenvolvido em dupla.
+Projeto 2 da disciplina de **Algoritmos e Programação II**, na Universidade Presbiteriana Mackenzie (3º semestre de 2026), desenvolvido em dupla.
 
 O mapa é uma grade de N linhas por M colunas, e cada posição representa um tipo de terreno:
 
