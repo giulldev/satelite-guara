@@ -3,7 +3,7 @@
  * Universidade Presbiteriana Mackenzie
  *
  * Integrantes:
- *   Giullia de Abbreu Carvalho
+ *   Giullia de Abreu Carvalho
  *   Raquel da Silva Paixao     
  *
  * Modo 1: le um mapa N x M e imprime o codigo (codificacao recursiva).
